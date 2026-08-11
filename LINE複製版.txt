@@ -3,6 +3,7 @@
 
 用法：挑一條，把〔 〕換成你的客戶，整段複製貼進 Manus（manus.im）送出。
 完整說明與行業範例：github.com/eliajhmauve/manus-sales-kit
+課堂實跑成品（打開就能看）：manus.im/share/OJDgRXx8DTDlm2ilAlnxW1
 
 ━━━━━━━━━━━━━━━
 ①主提示詞：拜訪前調查
